@@ -1,0 +1,41 @@
+
+        <html>
+        <head>
+            <meta charset="UTF-8"><title>Orden de Compra 19537</title>
+            <style>
+                body { font-family: 'Arial', sans-serif; font-size: 11px; margin: 20px; }
+                .header-container { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; border-bottom: 2px solid #000; padding-bottom: 10px; }
+                .header-logo { height: 60px; }
+                .header-title { text-align: center; margin: 0; font-size: 18px; flex-grow: 1; }
+                .header-barcode { height: 60px; }
+                .header-table { width: 100%; font-size: 10px; margin-bottom: 20px; }
+                .header-table td { padding: 3px; }
+                .main-table { width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 11px; }
+                .main-table th, .main-table td { border: 1px solid #000; padding: 6px; text-align: left; }
+                .main-table th { background-color: #f2f2f2; }
+                .btn-print { margin-top: 30px; padding: 10px 20px; font-size: 14px; cursor: pointer; background-color: #4CAF50; color: white; border: none; border-radius: 5px; }
+                @media print { .btn-print { display: none; } }
+            </style>
+        </head>
+        <body>
+            <div class="header-container">
+                <img src="logo_diemsa.png" class="header-logo" alt="Logo Diemsa">
+                <h2 class="header-title">FORMATO DE ORDEN DE COMPRA</h2>
+                <img src="codigo_orden_19537.png" class="header-barcode" alt="Codigo Barras Orden">
+            </div>
+            <table class="header-table">
+                <tr><td><b>ORDEN DE COMPRA:</b> OC 6-2-5060584-874173</td><td><b>FECHA DE ENTREGA:</b> 21/09/2026</td></tr>
+                <tr><td><b>PROVEEDOR:</b> (323) MOBILIARIO DIEMSA MR SA DE CV</td><td><b>MEDIO DE ENVIO:</b> Rampa</td></tr>
+                <tr><td><b>TIPO DE PEDIDO:</b> TIENDAS NUEVAS</td><td><b>BOD / CENTRO ENTREGA:</b> 98 - TIENDAS NUEVAS</td></tr>
+                <tr><td><b>COMPRADOR:</b> yahir</td><td><b>REGIÓN DESTINO:</b> 30004 - LAGUNA</td></tr>
+                <tr><td><b>MONEDA:</b> MXN</td><td><b>FOLIO:</b> 19537</td></tr>
+                <tr><td><b>FECHA:</b> 21/09/2026 10:25</td><td><b>TIENDA:</b> CEDIS</td></tr>
+            </table>
+            <table class="main-table">
+                <tr><th>No.</th><th>Código</th><th>Descripción</th><th>Marca</th><th>Cant.</th><th>Precio Unitario</th><th>Importe</th></tr>
+                <tr><td>1</td><td>N/A</td><td>2 MENSULA ENTREPANO TARIMA ESCALONADA DE ALTAVOCES PROT</td><td>DIEMSA</td><td>1</td><td>0.00</td><td>0.00</td></tr>
+                <tr><td colspan="4" style="text-align: right;"><b>TOTAL ARTÍCULOS:</b></td><td><b>1</b></td><td><b>TOTAL</b></td><td><b>0.00</b></td></tr>
+            </table>
+            <center><button class="btn-print" onclick="window.print()">🖨️ Imprimir Formato a PDF</button></center>
+        </body></html>
+        
